@@ -74,7 +74,7 @@
   font-size: 10px;
   letter-spacing: 2px;
   color: var(--accent);
-  text-shadow: 0 0 12px var(--accent-glow);
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.8);
   pointer-events: none;
   user-select: none;
   opacity: 0;
@@ -106,9 +106,9 @@
   transition:
     opacity 0.4s ease,
     visibility 0.4s ease;
-  --hud-color: rgba(0, 255, 255, 0.6);
-  --hud-glow: rgba(0, 255, 255, 0.4);
-  --hud-border: rgba(0, 255, 255, 0.15);
+  --hud-color: rgba(211, 222, 228, 0.88);
+  --hud-glow: transparent;
+  --hud-border: rgba(211, 222, 228, 0.2);
 }
 
 #intel-hud.active {
@@ -119,7 +119,7 @@
 #intel-hud * {
   font-family: var(--font-mono);
   color: var(--hud-color);
-  text-shadow: 0 0 4px var(--hud-glow);
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.85);
   text-transform: uppercase;
   line-height: 1.6;
 }

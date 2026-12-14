@@ -581,6 +581,9 @@ Nothing an entry describes is bundled, so a self-hosted instance serves every
 entry without hosting data. Manifests are validated strictly when
 `src/library/catalog.js` loads (unknown fields are errors), so an invalid entry
 fails the unit suite. Authoring guide: [DATA-LIBRARY.md](DATA-LIBRARY.md).
+A separate collapsible **OSINT research resources** directory below the entries
+links to investigation databases, methods and open-source GitHub projects;
+these external references open in a new tab and are not live map layers.
 
 Three kinds ship. A `dataset` (GeoJSON, GeoJSON Lines, CSV with lat/lon
 columns, a JSON record list read from `source.records` with named or guessed

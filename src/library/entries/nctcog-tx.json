@@ -2,18 +2,18 @@
   "id": "nctcog-tx",
   "kind": "tiles",
   "family": "imagery",
-  "title": "North Central Texas (NCTCOG) Ortho",
-  "provider": "NCTCOG",
-  "description": "Aerial orthophotos: North Central Texas (NCTCOG) jurisdiction.",
+  "title": "Grand Prairie, Texas Aerial Imagery (2023)",
+  "provider": "City of Grand Prairie",
+  "description": "Six-inch aerial orthophotos covering Grand Prairie, Texas, from the 2023 NCTCOG orthoimagery project.",
   "icon": "▣",
   "maintainer": "github:asturksever",
   "coverage": {
     "countries": ["US"],
-    "bbox": [-97.5865, 32.5326, -96.9946, 33.0056]
+    "bbox": [-97.18, 32.53, -96.9, 32.83]
   },
   "source": {
     "format": "bbox",
-    "url": "https://mapitimage.tarrantcounty.com/arcgis/rest/services/Aerials/2011_NCTCOG_Ortho/ImageServer/exportImage?bbox={bbox-epsg-3857}&bboxSR=3857&imageSR=3857&size=256,256&format=jpgpng&f=image",
+    "url": "https://gis.gptx.org/serveradaptor/rest/services/Imagery/Aerial2023/ImageServer/exportImage?bbox={bbox-epsg-3857}&bboxSR=3857&imageSR=3857&size=256,256&format=jpgpng&f=image",
     "fetch": "browser-direct",
     "cacheSeconds": 86400,
     "minZoom": 11,
@@ -27,22 +27,22 @@
   },
   "imagery": {
     "type": "ortho",
-    "resolution": "sub-foot to 1 ft (local program)",
-    "resolutionM": 0.15,
+    "resolution": "6 in",
+    "resolutionM": 0.1524,
     "trueOrtho": false,
-    "vintage": "2011–present",
+    "vintage": "2023",
     "updateCycle": "Local flight cycle (typically annual to 3-yearly)",
     "registry": "https://imagery-registry.netlify.app/"
   },
   "licence": {
     "name": "Local government open data — see publisher terms",
-    "url": "https://www.nctcog.org/",
+    "url": "https://gis.gptx.org/",
     "operatorOptIn": true
   },
   "attribution": {
-    "text": "North Central Texas Council of Governments",
-    "url": "https://www.nctcog.org/"
+    "text": "City of Grand Prairie / NCTCOG",
+    "url": "https://gis.gptx.org/"
   },
   "status": "community",
-  "reviewed": "2026-10-23"
+  "reviewed": "2026-12-14"
 }

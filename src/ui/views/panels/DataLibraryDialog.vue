@@ -12,6 +12,7 @@ import {
   libraryThemeOptions,
 } from '../../libraryBrowser.js';
 import { useDataLibraryStore } from '../../stores/dataLibrary.js';
+import { RESEARCH_RESOURCES } from '../../researchResources.js';
 import DataLibraryCard from './DataLibraryCard.vue';
 
 // DATA LAYERS ▸ Browse data library, as src/ui/libraryBrowser.js presents it.
@@ -177,6 +178,21 @@ const resetLabel = computed(() =>
           @zoom="controls?.zoom($event)"
         />
       </ul>
+      <details class="research-resources">
+        <summary>{{ t('OSINT RESEARCH RESOURCES') }}</summary>
+        <p class="research-resources-intro">
+          {{ t('Investigation databases, methods and open-source tools. These open in a new tab.') }}
+        </p>
+        <ul class="research-resources-list">
+          <li v-for="resource in RESEARCH_RESOURCES" :key="resource.url">
+            <a :href="resource.url" target="_blank" rel="noopener noreferrer">
+              <strong>{{ resource.name }}</strong>
+              <span>{{ t(resource.description) }}</span>
+              <small>{{ resource.source }}</small>
+            </a>
+          </li>
+        </ul>
+      </details>
     </div>
   </UiDialog>
 </template>

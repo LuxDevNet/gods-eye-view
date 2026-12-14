@@ -16,7 +16,7 @@
     },
     "fetch": "browser-direct",
     "cacheSeconds": 86400,
-    "maxFeatures": 100,
+    "maxFeatures": 28,
     "maxPages": 1
   },
   "display": {
@@ -35,5 +35,5 @@
     "url": "https://portwatch.imf.org/"
   },
   "status": "incubating",
-  "reviewed": "2026-10-22"
+  "reviewed": "2026-12-14"
 }

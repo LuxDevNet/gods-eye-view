@@ -220,7 +220,7 @@ html:not([lang='en']):not(:lang(zh)):not(:lang(ja))
   width: 128px;
   height: auto;
   margin: 0 auto 24px;
-  filter: drop-shadow(0 0 24px rgba(0, 246, 255, 0.42));
+  filter: drop-shadow(0 3px 6px rgba(0, 0, 0, 0.4));
   animation: logo-pulse 2s ease-in-out infinite;
 }
 
@@ -457,7 +457,7 @@ html[data-locale-pending] [data-i18n] {
 .pp-toggle-btn.active {
   border-color: var(--accent);
   background: var(--accent-dim);
-  box-shadow: 0 0 12px rgba(0, 212, 255, 0.15);
+  box-shadow: none;
 }
 
 .pp-icon {
@@ -892,35 +892,19 @@ body.ui-clean-view #scene-runtime.active {
 
 /* ── Detection Toggle States ─────────────────── */
 #detection-toggle.active {
-  border-color: rgba(0, 255, 80, 0.6);
-  background: rgba(0, 255, 80, 0.1);
-  box-shadow: 0 0 12px rgba(0, 255, 80, 0.15);
+  border-color: var(--accent);
+  background: var(--accent-dim);
+  box-shadow: none;
 }
 
-#detection-toggle.active .pp-label {
-  color: rgba(0, 255, 80, 0.9);
-}
-
+#detection-toggle.active .pp-label,
 #detection-toggle.active .pp-icon {
-  color: rgba(0, 255, 80, 0.9);
-  text-shadow: 0 0 6px rgba(0, 255, 80, 0.5);
+  color: var(--accent);
 }
 
 #detection-toggle.panoptic {
-  border-color: rgba(0, 255, 80, 0.8);
-  background: rgba(0, 255, 80, 0.18);
-  box-shadow: 0 0 16px rgba(0, 255, 80, 0.25);
-  animation: detection-pulse 2s ease-in-out infinite;
-}
-
-@keyframes detection-pulse {
-  0%,
-  100% {
-    box-shadow: 0 0 12px rgba(0, 255, 80, 0.15);
-  }
-  50% {
-    box-shadow: 0 0 22px rgba(0, 255, 80, 0.35);
-  }
+  border-color: var(--accent);
+  background: rgba(184, 199, 209, 0.14);
 }
 
 /* ── Parameter Slider Panel ──────────────────── */

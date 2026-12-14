@@ -513,7 +513,7 @@ test('detection lifecycle re-hosts unchanged painters behind the sole host liste
     assert.equal(surface.style.mixBlendMode, 'screen');
     assert.equal(
       surface.style.filter,
-      'contrast(1.05) saturate(1.05) drop-shadow(0 0 3px rgba(0, 244, 255, 0.4))',
+      'contrast(1.05) saturate(1.05)',
     );
     assert.equal(surface.style.display, 'none');
 
@@ -617,12 +617,9 @@ test('detection lifecycle re-hosts unchanged painters behind the sole host liste
     // These are the exact engine calls made by military style presets after
     // their production UI gate chooses CRT/NVG/FLIR defaults.
     const expectedThemes = {
-      retro:
-        'contrast(1.08) saturate(1.04) drop-shadow(0 0 3px rgba(255, 176, 56, 0.45))',
-      surveillance:
-        'contrast(1.12) saturate(1.12) drop-shadow(0 0 3px rgba(120, 255, 120, 0.42))',
-      thermal:
-        'contrast(1.1) saturate(1.08) drop-shadow(0 0 3px rgba(255, 224, 170, 0.42))',
+      retro: 'contrast(1.08) saturate(1.04)',
+      surveillance: 'contrast(1.12) saturate(1.12)',
+      thermal: 'contrast(1.1) saturate(1.08)',
     };
     for (const style of ['retro', 'surveillance', 'thermal']) {
       setMode('OFF');
@@ -641,7 +638,7 @@ test('detection lifecycle re-hosts unchanged painters behind the sole host liste
     assert.equal(surface.style.mixBlendMode, 'screen');
     assert.equal(
       surface.style.filter,
-      'contrast(1.05) saturate(1.05) drop-shadow(0 0 3px rgba(0, 244, 255, 0.4))',
+      'contrast(1.05) saturate(1.05)',
     );
     env.postRender.raise();
     assert.equal(getMode(), 'OFF');

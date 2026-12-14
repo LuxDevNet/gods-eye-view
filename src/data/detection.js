@@ -333,7 +333,7 @@ let _debugBanner = false;
  *  Shared with the render-demand policy, which owes the scene a frame for exactly
  *  as long as this window is open (`detectionRenderDemand.js`). */
 const FADE_MS = DETECTION_ENABLE_FADE_MS;
-/** @constant {number} GLOW_PX - Soft glow radius, applied once via a CSS drop-shadow (not per-primitive). */
+/** @constant {number} GLOW_PX - Optional compositor glow radius; zero keeps labels crisp. */
 const GLOW_PX = DETECTION_STYLE.glowPx;
 
 /**
@@ -2462,7 +2462,9 @@ function _applySurfaceTheme() {
   if (!_hostSurface) return;
   _hostSurface.style.mixBlendMode = _theme.blend;
   // This exact CSS chain is one compositor pass over the finished layer.
-  _hostSurface.style.filter = `${_theme.filter} drop-shadow(0 0 ${GLOW_PX}px ${_theme.glow})`;
+  _hostSurface.style.filter = GLOW_PX
+    ? `${_theme.filter} drop-shadow(0 0 ${GLOW_PX}px ${_theme.glow})`
+    : _theme.filter;
 }
 
 function _syncSurfaceVisibility() {

@@ -3,7 +3,7 @@
    Four selectable themes under Visual → Overlay → HUD → Style:
      - dual-reg   (default): Ice-tungsten + fading amber registration L-marks
      - vault               : P31 mint-cyan + dual-tone amber-vertex L-marks + bordered tags
-     - dual-bezel          : Outer glowing amber viewport bezel + top-center azimuth ticks
+     - dual-bezel          : Outer amber viewport bezel + top-center azimuth ticks
      - classic             : Shader-reactive cyan/green/amber + aligned CSS corner L-marks
    ═══════════════════════════════════════════════════════════════════════════ */
 
@@ -119,9 +119,7 @@ body.recording-mode #intel-hud[data-hud-style] #hud-rec-dot {
   color: #f6f9fd;
   font-weight: 700;
   letter-spacing: 0.15em;
-  text-shadow:
-    0 0 12px rgba(246, 249, 253, 0.28),
-    0 1px 4px rgba(0, 0, 0, 0.9);
+  text-shadow: 0 1px 4px rgba(0, 0, 0, 0.9);
 }
 
 #intel-hud[data-hud-style] .hud-where {
@@ -225,11 +223,10 @@ body.recording-mode #intel-hud[data-hud-style] #hud-rec-dot {
   --hud-reg-amber-rule: rgba(255, 179, 0, 0.44);
   --hud-reg-red: #ff453a;
   --hud-reg-red-ink: #ff5a50;
-  --hud-reg-glow: 0 0 5px rgba(150, 228, 240, 0.3), 0 0 1px rgba(0, 0, 0, 0.45);
-  --hud-reg-glow-hot:
-    0 0 8px rgba(170, 236, 248, 0.4), 0 0 1px rgba(0, 0, 0, 0.5);
-  --hud-reg-glow-amber: 0 0 8px rgba(255, 179, 0, 0.5);
-  --hud-reg-glow-red: 0 0 8px rgba(255, 69, 58, 0.75);
+  --hud-reg-glow: 0 1px 3px rgba(0, 0, 0, 0.85);
+  --hud-reg-glow-hot: 0 1px 3px rgba(0, 0, 0, 0.85);
+  --hud-reg-glow-amber: 0 1px 3px rgba(0, 0, 0, 0.85);
+  --hud-reg-glow-red: 0 1px 3px rgba(0, 0, 0, 0.85);
 }
 
 #intel-hud[data-hud-style='dual-reg'] * {
@@ -380,7 +377,7 @@ body.recording-mode #intel-hud[data-hud-style] #hud-rec-dot {
   font-weight: 600;
   letter-spacing: 0.22em;
   color: var(--hud-reg-red-ink);
-  text-shadow: 0 0 8px rgba(255, 69, 58, 0.5);
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.85);
 }
 
 #intel-hud[data-hud-style='dual-reg'] #hud-timestamp {
@@ -441,7 +438,7 @@ html:not([dir='rtl'])
   padding: 0 5px;
   border: 1px solid rgba(255, 179, 0, 0.62);
   color: var(--hud-reg-amber);
-  text-shadow: 0 0 8px rgba(255, 179, 0, 0.45);
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.85);
 }
 
 #intel-hud[data-hud-style='dual-reg'] :is(#hud-mgrs, #hud-gsd) {
@@ -482,10 +479,9 @@ html:not([dir='rtl'])
   --hud-v-amber: #ffb300;
   --hud-v-red: #ff453a;
   --hud-v-red-ink: #ff6056;
-  --hud-v-glow: 0 0 6px rgba(143, 245, 221, 0.34), 0 0 1px rgba(0, 0, 0, 0.45);
-  --hud-v-glow-hot:
-    0 0 10px rgba(143, 245, 221, 0.48), 0 0 1px rgba(0, 0, 0, 0.5);
-  --hud-v-glow-amb: 0 0 9px rgba(255, 179, 0, 0.52);
+  --hud-v-glow: 0 1px 3px rgba(0, 0, 0, 0.85);
+  --hud-v-glow-hot: 0 1px 3px rgba(0, 0, 0, 0.85);
+  --hud-v-glow-amb: 0 1px 3px rgba(0, 0, 0, 0.85);
 }
 
 #intel-hud[data-hud-style='vault'] * {
@@ -650,7 +646,7 @@ html:not([dir='rtl'])
   padding: 0 5px;
   border: 1px solid rgba(255, 69, 58, 0.62);
   color: var(--hud-v-red-ink);
-  text-shadow: 0 0 8px rgba(255, 69, 58, 0.52);
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.85);
 }
 
 #intel-hud[data-hud-style='vault'][data-recording='on'] .hud-rec-label,
@@ -757,10 +753,9 @@ html:not([dir='rtl']) #intel-hud[data-hud-style='vault'] #hud-timestamp::after {
   --hud-b-frame: rgba(255, 179, 0, 0.56);
   --hud-b-red: #ff453a;
   --hud-b-red-ink: #ff5c52;
-  --hud-b-glow: 0 0 6px rgba(155, 232, 226, 0.28), 0 0 1px rgba(0, 0, 0, 0.48);
-  --hud-b-glow-hot:
-    0 0 10px rgba(185, 242, 238, 0.38), 0 0 1px rgba(0, 0, 0, 0.52);
-  --hud-b-glow-amb: 0 0 10px rgba(255, 179, 0, 0.52);
+  --hud-b-glow: 0 1px 3px rgba(0, 0, 0, 0.85);
+  --hud-b-glow-hot: 0 1px 3px rgba(0, 0, 0, 0.85);
+  --hud-b-glow-amb: 0 1px 3px rgba(0, 0, 0, 0.85);
 }
 
 #intel-hud[data-hud-style='dual-bezel'][data-time-state='replay'] {
@@ -880,7 +875,7 @@ body.mobile-shell #intel-hud[data-hud-style='dual-bezel']::after {
   font-weight: 600;
   letter-spacing: 0.22em;
   color: var(--hud-b-red-ink);
-  text-shadow: 0 0 8px rgba(255, 69, 58, 0.55);
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.85);
 }
 
 #intel-hud[data-hud-style='dual-bezel'] #hud-timestamp {
@@ -986,8 +981,8 @@ html:not([dir='rtl'])
     var(--hud-color, rgba(0, 255, 255, 0.66)) 65%,
     rgb(235, 255, 255)
   );
-  --hud-c-glow: 0 0 5px var(--hud-glow, rgba(0, 255, 255, 0.42));
-  --hud-c-glow-hot: 0 0 9px var(--hud-glow, rgba(0, 255, 255, 0.5));
+  --hud-c-glow: 0 1px 3px rgba(0, 0, 0, 0.85);
+  --hud-c-glow-hot: 0 1px 3px rgba(0, 0, 0, 0.85);
   --hud-c-amber: #ffb300;
   --hud-c-red: #ff3b30;
 }
@@ -1049,7 +1044,7 @@ html:not([dir='rtl'])
   letter-spacing: 0.16em;
   line-height: 1.25;
   color: var(--hud-c-amber);
-  text-shadow: 0 0 8px rgba(255, 179, 0, 0.55);
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.85);
   margin: 0 0 6px;
 }
 
@@ -1086,7 +1081,7 @@ html:not([dir='rtl'])
   font-weight: 600;
   letter-spacing: 2px;
   color: #ff554c;
-  text-shadow: 0 0 7px rgba(255, 59, 48, 0.58);
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.85);
 }
 
 #intel-hud[data-hud-style='classic'] #hud-timestamp {
@@ -1105,7 +1100,7 @@ html:not([dir='rtl'])
   top: 0;
   right: 0;
   color: var(--hud-c-amber);
-  text-shadow: 0 0 8px rgba(255, 179, 0, 0.55);
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.85);
 }
 
 #intel-hud[data-hud-style='classic'] .hud-orbital {
@@ -1125,12 +1120,12 @@ html:not([dir='rtl'])
 
 #intel-hud[data-hud-style='classic'][data-time-state='replay'] .hud-rec-label {
   color: var(--hud-c-amber);
-  text-shadow: 0 0 8px rgba(255, 179, 0, 0.55);
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.85);
 }
 
 #intel-hud[data-hud-style='classic'][data-time-state='replay'] #hud-timestamp {
   color: var(--hud-c-amber);
-  text-shadow: 0 0 10px rgba(255, 179, 0, 0.55);
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.85);
 }
 
 #intel-hud[data-hud-style='classic'][data-time-state='replay'] .hud-orbital {
@@ -1142,7 +1137,7 @@ html:not([dir='rtl'])
   border: 1px solid rgba(255, 179, 0, 0.66);
   background: rgba(255, 179, 0, 0.06);
   color: var(--hud-c-amber);
-  text-shadow: 0 0 8px rgba(255, 179, 0, 0.48);
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.85);
   opacity: 1;
 }
 

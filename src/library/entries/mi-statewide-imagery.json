@@ -2,7 +2,7 @@
   "id": "mi-statewide-imagery",
   "kind": "tiles",
   "family": "imagery",
-  "title": "Michigan Statewide Imagery (2024)",
+  "title": "Michigan Statewide Imagery",
   "provider": "MiSAIL / DTMB",
   "description": "Aerial orthophotos: Statewide coverage of Michigan (preview bounds cover the Lower Peninsula; service covers both peninsulas).",
   "icon": "▣",
@@ -12,8 +12,8 @@
     "bbox": [-86.5, 41.7, -82.41, 45.9]
   },
   "source": {
-    "format": "bbox",
-    "url": "https://imagery.michigan.gov/server/rest/services/Michigan_imagery_2024/ImageServer/exportImage?bbox={bbox-epsg-3857}&bboxSR=3857&imageSR=3857&size=256,256&format=jpgpng&f=image",
+    "format": "xyz",
+    "url": "https://imagery.michigan.gov/server/rest/services/Michigan_imagery_public/MapServer/tile/{z}/{y}/{x}",
     "fetch": "browser-direct",
     "cacheSeconds": 86400,
     "minZoom": 6,
@@ -30,7 +30,7 @@
     "resolution": "30 cm – 1 m",
     "resolutionM": 0.3,
     "trueOrtho": false,
-    "vintage": "2024–present",
+    "vintage": "Current public mosaic",
     "updateCycle": "Rolling",
     "registry": "https://imagery-registry.netlify.app/"
   },
@@ -44,5 +44,5 @@
     "url": "https://gis-michigan.opendata.arcgis.com/"
   },
   "status": "community",
-  "reviewed": "2026-10-23"
+  "reviewed": "2026-12-14"
 }

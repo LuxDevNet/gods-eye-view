@@ -162,11 +162,11 @@ export const NATIVE_CARD_STYLE = Object.freeze({
     '700 9px "JetBrains Mono", "Noto Sans Arabic", "Noto Sans Hebrew", monospace',
 });
 
-/** Detection fonts and compositor glow retained for the sensor overlay. */
+/** Detection fonts and compositor treatment for the sensor overlay. */
 export const DETECTION_STYLE = Object.freeze({
   font: '600 10px JetBrains Mono, monospace',
   microFont: '500 9px JetBrains Mono, monospace',
-  glowPx: 3,
+  glowPx: 0,
 });
 
 /**

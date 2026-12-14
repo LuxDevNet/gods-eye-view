@@ -202,11 +202,17 @@ async function probeEntry(entry) {
             signal: AbortSignal.timeout(20_000),
             redirect: 'error',
           });
-          await response.arrayBuffer();
+          const bytes = new Uint8Array(await response.arrayBuffer());
           status = response.status;
+          const jpeg =
+            bytes[0] === 0xff && bytes[1] === 0xd8 && bytes[2] === 0xff;
+          const png =
+            bytes[0] === 0x89 && bytes[1] === 0x50 && bytes[2] === 0x4e;
           if (
             response.ok &&
-            /^image\//.test(response.headers.get('content-type') || '')
+            (/^image\//.test(response.headers.get('content-type') || '') ||
+              jpeg ||
+              png)
           )
             return { id: entry.id, ok: true, status, ms: Date.now() - started };
         } catch (error) {
@@ -258,7 +264,7 @@ async function probeEntry(entry) {
             entry.source.query,
             0,
             // Some huge view services refuse a page smaller than their own.
-            entry.source.view ? 2000 : 100,
+            entry.source.view ? 2000 : Math.min(entry.source.maxFeatures ?? 100, 100),
             // A view-bounded layer is probed over its sample area.
             entry.source.view?.sample ?? null,
           )

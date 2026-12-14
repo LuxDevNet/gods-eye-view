@@ -4,7 +4,9 @@ DATA LAYERS is the curated set of core layers. The Data Library holds
 everything else: regional sources, niche themes and community contributions.
 A viewer opens it from **DATA LAYERS ▸ Browse data library**, adds what they
 want, and the entry appears in the panel under **Library**. Nothing in the
-library is on until someone adds it.
+library is on until someone adds it. The dialog also has a separate **OSINT
+research resources** directory for external investigation databases, methods
+and open-source GitHub projects; those links are references, not map layers.
 
 Runtime behaviour is described in [CURRENT-STATE.md](CURRENT-STATE.md#data-library).
 This page is the authoring guide.

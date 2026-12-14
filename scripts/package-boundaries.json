@@ -326,6 +326,7 @@
       "src/ui/placePick.js",
       "src/ui/radioContext.js",
       "src/ui/radioTunerModel.js",
+      "src/ui/researchResources.js",
       "src/ui/rail/PanelCollapseButton.vue",
       "src/ui/rail/RailChips.vue",
       "src/ui/rail/RailPanel.vue",

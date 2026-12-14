@@ -71,24 +71,24 @@ const skyTime = worldTimeFor('sky');
 /** Color palettes keyed by shader mode; applied as CSS custom properties. */
 const HUD_COLORS = {
   surveillance: {
-    main: 'rgba(51, 255, 51, 0.8)',
-    glow: 'rgba(51, 255, 51, 0.5)',
-    border: 'rgba(51, 255, 51, 0.2)',
+    main: 'rgba(190, 211, 193, 0.9)',
+    glow: 'transparent',
+    border: 'rgba(190, 211, 193, 0.24)',
   },
   thermal: {
-    main: 'rgba(255, 255, 255, 0.7)',
-    glow: 'rgba(255, 255, 255, 0.4)',
-    border: 'rgba(255, 255, 255, 0.15)',
+    main: 'rgba(238, 238, 234, 0.9)',
+    glow: 'transparent',
+    border: 'rgba(238, 238, 234, 0.22)',
   },
   retro: {
-    main: 'rgba(255, 170, 0, 0.8)',
-    glow: 'rgba(255, 170, 0, 0.5)',
-    border: 'rgba(255, 170, 0, 0.2)',
+    main: 'rgba(218, 194, 153, 0.9)',
+    glow: 'transparent',
+    border: 'rgba(218, 194, 153, 0.24)',
   },
   _default: {
-    main: 'rgba(0, 255, 255, 0.6)',
-    glow: 'rgba(0, 255, 255, 0.4)',
-    border: 'rgba(0, 255, 255, 0.15)',
+    main: 'rgba(211, 222, 228, 0.88)',
+    glow: 'transparent',
+    border: 'rgba(211, 222, 228, 0.2)',
   },
 };
 

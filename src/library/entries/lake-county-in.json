@@ -13,7 +13,7 @@
   },
   "source": {
     "format": "xyz",
-    "url": "https://tiles.arcgis.com/tiles/8CXRnvSfSpwdf0R6/arcgis/rest/services/LakeIN2023Aerial/MapServer/tile/{z}/{y}/{x}",
+    "url": "https://tiles.arcgis.com/tiles/8CXRnvSfSpwdf0R6/arcgis/rest/services/LakeIN2026/MapServer/tile/{z}/{y}/{x}",
     "fetch": "browser-direct",
     "cacheSeconds": 86400,
     "minZoom": 11,
@@ -30,7 +30,7 @@
     "resolution": "sub-foot to 1 ft (local program)",
     "resolutionM": 0.15,
     "trueOrtho": false,
-    "vintage": "2023–present",
+    "vintage": "2026–present",
     "updateCycle": "Local flight cycle (typically annual to 3-yearly)",
     "registry": "https://imagery-registry.netlify.app/"
   },
@@ -40,9 +40,9 @@
     "operatorOptIn": true
   },
   "attribution": {
-    "text": "Lake County Surveyor's Office",
+    "text": "GRW Inc. / Lake County Surveyor's Office",
     "url": "https://www.lakecountyin.org/"
   },
   "status": "community",
-  "reviewed": "2026-10-23"
+  "reviewed": "2026-12-14"
 }

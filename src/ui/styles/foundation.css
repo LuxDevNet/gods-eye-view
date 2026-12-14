@@ -25,22 +25,22 @@
   --glass-focus-ring: 0 0 0 3px rgba(150, 225, 255, 0.14);
   --glass-divider: rgba(255, 255, 255, 0.08);
   --glass-blur: 22px;
-  --glass-backdrop: blur(var(--glass-blur)) saturate(1.6);
+  --glass-backdrop: blur(var(--glass-blur)) saturate(1.15);
   --glass-specular: inset 0 1px 0 rgba(255, 255, 255, 0.12);
   --glass-shadow: 0 10px 30px rgba(0, 0, 0, 0.42), 0 1px 3px rgba(0, 0, 0, 0.3);
   --glass-elevation: var(--glass-specular), var(--glass-shadow);
-  --accent: #00d4ff;
+  --accent: #b8c7d1;
   /* Every scrolling surface's scrollbar (the kit's .ui-scroll). */
-  --scroll-thumb: rgba(0, 212, 255, 0.46);
+  --scroll-thumb: rgba(184, 199, 209, 0.38);
   --scroll-track: rgba(255, 255, 255, 0.06);
-  --accent-dim: rgba(0, 212, 255, 0.15);
-  --accent-glow: rgba(0, 212, 255, 0.4);
-  --smart-auto-color: #9defff;
-  --smart-auto-border: rgba(0, 212, 255, 0.45);
-  --smart-auto-bg: rgba(0, 212, 255, 0.06);
-  --text-primary: #e8eaed;
-  --text-secondary: rgba(232, 234, 237, 0.5);
-  --text-dim: rgba(232, 234, 237, 0.3);
+  --accent-dim: rgba(184, 199, 209, 0.1);
+  --accent-glow: rgba(184, 199, 209, 0.22);
+  --smart-auto-color: #d3dee4;
+  --smart-auto-border: rgba(184, 199, 209, 0.36);
+  --smart-auto-bg: rgba(184, 199, 209, 0.06);
+  --text-primary: #eceeef;
+  --text-secondary: rgba(236, 238, 239, 0.66);
+  --text-dim: rgba(236, 238, 239, 0.42);
   /* Opaque surface for browser-painted menus, which cannot use --glass-bg. */
   --menu-bg: #12121c;
   --font-mono: 'JetBrains Mono', 'SF Mono', 'Fira Code', monospace;
@@ -788,7 +788,7 @@ body.cockpit-mode #cockpit-cloud-effects.active {
 #gev-voice-button:hover {
   color: #ffffff;
   border-color: var(--accent);
-  box-shadow: 0 0 12px rgba(0, 212, 255, 0.22);
+  box-shadow: none;
 }
 
 .gev-voice-readout {
@@ -867,26 +867,19 @@ body.cockpit-mode #cockpit-cloud-effects.active {
 }
 
 #title-bar .title-glow {
-  position: absolute;
-  top: -20px;
-  inset-inline-start: -20px;
-  width: 200px;
-  height: 80px;
-  background: radial-gradient(ellipse, var(--accent-dim) 0%, transparent 70%);
-  filter: blur(20px);
-  opacity: 0.6;
+  display: none;
 }
 
 #title-bar h1 {
   display: flex;
   align-items: center;
   gap: 10px;
-  font-family: var(--font-mono);
+  font-family: var(--font-sans);
   font-size: 22px;
-  font-weight: 600;
-  letter-spacing: 6px;
+  font-weight: 500;
+  letter-spacing: 3px;
   color: var(--text-primary);
-  text-shadow: 0 0 30px var(--accent-glow);
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.75);
   position: relative;
 }
 
@@ -895,7 +888,7 @@ body.cockpit-mode #cockpit-cloud-effects.active {
   display: block;
   width: 44px;
   height: auto;
-  filter: drop-shadow(0 0 12px rgba(0, 246, 255, 0.5));
+  filter: drop-shadow(0 2px 3px rgba(0, 0, 0, 0.45));
 }
 
 /* The logo is a button: back to live at the start view. */
@@ -1035,6 +1028,6 @@ body.cockpit-mode #cockpit-cloud-effects.active {
   letter-spacing: 5px;
   color: var(--accent);
   margin-top: 4px;
-  text-shadow: 0 0 20px var(--accent-glow);
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.75);
   transition: var(--transition-smooth);
 }

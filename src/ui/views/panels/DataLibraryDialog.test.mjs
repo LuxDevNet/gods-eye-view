@@ -264,6 +264,27 @@ test('a language switch relabels the open dialog and keeps its filters', async (
   assert.equal($('#data-library input[type="search"]').value, 'eonet');
 });
 
+test('research resources offer safe external links without entering dataset filters', async (t_) => {
+  const { owner } = mount(t_);
+  owner.open();
+  await settle();
+  const resources = $('.research-resources');
+  resources.open = true;
+  const links = [...resources.querySelectorAll('a')];
+  assert.equal(links.length, 8);
+  assert.ok(links.some((link) => link.href === 'https://github.com/jivoi/awesome-osint'));
+  for (const link of links) {
+    assert.equal(link.target, '_blank');
+    assert.equal(link.rel, 'noopener noreferrer');
+    assert.match(link.href, /^https:\/\//);
+  }
+  const search = $('#data-library input[type="search"]');
+  search.value = 'no matching dataset';
+  search.dispatchEvent(new Event('input'));
+  await settle();
+  assert.equal(resources.querySelectorAll('a').length, 8);
+});
+
 test('clean view closes an open dialog', async (t_) => {
   const { owner } = mount(t_);
   owner.open();

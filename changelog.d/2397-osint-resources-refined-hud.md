@@ -1,0 +1,1 @@
+- Added a curated OSINT research directory to the Data Library with investigation databases, methods and open-source GitHub projects. Refined the interface with muted steel accents, clearer secondary text and crisp typography without colored text glow or detection-label halos. Updated the Lake County, Michigan and Grand Prairie imagery entries to current working public services.
